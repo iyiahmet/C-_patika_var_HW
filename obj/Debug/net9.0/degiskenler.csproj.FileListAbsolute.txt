@@ -1,0 +1,14 @@
+/home/ahmet/Patika_C#/degiskenler/bin/Debug/net9.0/degiskenler
+/home/ahmet/Patika_C#/degiskenler/bin/Debug/net9.0/degiskenler.deps.json
+/home/ahmet/Patika_C#/degiskenler/bin/Debug/net9.0/degiskenler.runtimeconfig.json
+/home/ahmet/Patika_C#/degiskenler/bin/Debug/net9.0/degiskenler.dll
+/home/ahmet/Patika_C#/degiskenler/bin/Debug/net9.0/degiskenler.pdb
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.GeneratedMSBuildEditorConfig.editorconfig
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.AssemblyInfoInputs.cache
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.AssemblyInfo.cs
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.csproj.CoreCompileInputs.cache
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.dll
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/refint/degiskenler.dll
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.pdb
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/degiskenler.genruntimeconfig.cache
+/home/ahmet/Patika_C#/degiskenler/obj/Debug/net9.0/ref/degiskenler.dll
